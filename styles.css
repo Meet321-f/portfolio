@@ -534,3 +534,16 @@
 .footer-top:hover {
   color: var(--lime);
 }
+
+/* Outline headings: letter shapes in the variable font overlap, so a transparent
+   fill shows stray lines inside them. Paint the fill over the stroke instead.
+   The stroke is doubled because the fill covers its inner half. */
+.outline-text {
+  -webkit-text-stroke-width: 3px;
+  paint-order: stroke fill;
+  color: var(--bg);
+}
+
+.hero-title .outline-text {
+  color: #242730;
+}
